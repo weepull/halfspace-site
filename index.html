@@ -9,14 +9,52 @@
     />
     <meta name="theme-color" content="#0B1622" />
     <title>Halfspace · tactics, with receipts</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Halfspace · tactics, with receipts" />
+    <meta
+      property="og:description"
+      content="Broadcast football video in; tracked players, events and tactical claims out, each citing the exact moment behind it."
+    />
+    <meta property="og:url" content="https://weepull.github.io/halfspace-site/" />
+    <meta property="og:image" content="https://weepull.github.io/halfspace-site/media/121364_0_hero.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>document.documentElement.classList.add("js");</script>
+    <style>.js .static-summary{display:none}.static-summary{color:#f4f1de;background:#0b1622;max-width:720px;margin:48px auto;padding:0 24px;font:16px/1.6 system-ui,sans-serif}.static-summary h1,.static-summary h2{font-family:Georgia,serif;font-weight:400}.static-summary a{color:#e0503a}</style>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1622'/%3E%3Cellipse cx='16' cy='21' rx='10' ry='4' fill='none' stroke='%23E0503A' stroke-width='2'/%3E%3Ccircle cx='16' cy='12' r='3.2' fill='%23F4F1DE'/%3E%3C/svg%3E"
     />
-    <script type="module" crossorigin src="/halfspace-site/assets/index-Cne7DsBx.js"></script>
+    <script type="module" crossorigin src="/halfspace-site/assets/index-CMKeSbE5.js"></script>
     <link rel="stylesheet" crossorigin href="/halfspace-site/assets/index-DJ4AFPKG.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main class="static-summary">
+        <h1>Halfspace: tactics, with receipts</h1>
+        <p>
+          Halfspace turns broadcast football video into tracked players, the ball, pitch positions and on-ball events
+          (passes, receipts, carries, possession). Every tactical claim it makes cites the exact events, by id and
+          timestamp, that back it. If a claim can't be cited, it isn't made.
+        </p>
+        <h2>What this page shows</h2>
+        <ul>
+          <li>A 30-second sample clip (121364_0), processed offline and replayed at 25 fps, not analysed in real time.
+            The pipeline runs at about 1.2 frames per second on a laptop and 2.3 on a T4 GPU.</li>
+          <li>27 events read from the clip, 100% of frames mapped to the pitch, 0 team flips after per-track voting.</li>
+          <li>Sample claims built from those real events, each tagged as a sample.</li>
+        </ul>
+        <h2>Measured so far</h2>
+        <ul>
+          <li>Agent citation validity 0.94 and validator pass rate 0.91, on a frozen, hand-labelled gold set of 42 items.</li>
+          <li>Abstention 8/8 on the 8 quiet windows in that set (a small sample).</li>
+          <li>Rule-based tactical detection macro-F1 0.84 on 60 hand-labelled windows (4 labels, 15 each).</li>
+          <li>Position accuracy against SoccerNet ground truth: first measurement done; the camera-calibration fix it pointed to is in progress, and the numbers will follow it.</li>
+        </ul>
+        <p>
+          Built on roboflow/sports, supervision, Ultralytics YOLO and StatsBomb open data. Video: Bundesliga sample clip
+          from the roboflow/sports demo set. <a href="https://github.com/weepull">github.com/weepull</a>
+        </p>
+      </main>
+    </div>
   </body>
 </html>
